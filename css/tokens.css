@@ -1,0 +1,27 @@
+:root {
+  --pa-yellow: #f5ed63;          
+  --pa-sand: #f3e5c3;            
+  --pa-beige: #fcfaf3;           
+  --pa-gray: #ededed;            
+  --pa-ink: rgba(0, 0, 0, 0.87); 
+  --pa-ink-2: rgba(0, 0, 0, 0.6);  
+  --pa-ink-3: rgba(0, 0, 0, 0.38); 
+  --pa-line: #6b6a6a;            
+  --pa-line-soft: #e0ddd3;       
+  --pa-hover: #8d8d8d;           
+  --pa-wash: rgba(0, 0, 0, 0.043); 
+  --pa-error: #e01041;
+  --pa-success: #148041;
+  --pa-warning: #f15326;
+  --pa-radius: 2px;
+  --pa-h: 36px;                  
+  --pa-h-sm: 24px;               
+  --pa-pad: 7px 12px;
+  --pa-ring: 0 0 0 3px rgba(0, 0, 0, 0.07); 
+  --pa-ease: cubic-bezier(0.215, 0.61, 0.355, 1);
+  --pa-font: 'General Sans', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --pa-text: 14px;
+  --pa-text-sm: 12px;
+  --pa-title: 24px;              
+  --pa-heading: 20px;            
+}

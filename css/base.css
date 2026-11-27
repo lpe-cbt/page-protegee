@@ -1,0 +1,8 @@
+*, *::before, *::after { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  font-family: var(--pa-font); font-size: var(--pa-text); line-height: 20px;
+  color: var(--pa-ink); background: var(--pa-beige); color-scheme: light;
+}
+button { font: inherit; color: inherit; }
+::selection { background: var(--pa-yellow); }
