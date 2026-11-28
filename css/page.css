@@ -6,6 +6,7 @@
   --page-display: clamp(32px, 5vw, 52px);
   --page-max: 1000px;
   --page-gutter: 24px;
+  --page-indent: 24px;
 }
 .ds-strip--accent, .ds-badge--accent { color: var(--pa-on-yellow); }
 html { height: auto; scroll-padding-top: 132px; }
@@ -89,7 +90,8 @@ section > .ds-section-title { font-size: var(--pa-title); line-height: 32px; mar
 section > .lede { margin: 0 0 32px; max-width: 62ch; font-size: 18px; line-height: 28px; color: var(--pa-ink-2); }
 h3 { margin: 40px 0 8px; font-size: var(--pa-heading); line-height: 28px; font-weight: 500; }
 h4 { margin: 24px 0 4px; font-size: var(--page-text); line-height: var(--page-leading); font-weight: 600; }
-.stakes > h3:first-child { margin-top: 32px; }
+.stakes > h3:first-child, .stakes > .lvl3:first-child > h3 { margin-top: 32px; }
+.lvl3, .lvl4 { padding-left: var(--page-indent); }
 .stakes ul, .stakes ol { padding-left: 20px; margin: 0; }
 .stakes li + li { margin-top: 8px; }
 .stakes p { margin: 8px 0; }
@@ -199,7 +201,7 @@ ol.steps .ds-chip { vertical-align: 2px; margin-right: 4px; }
 .kpi-item { display: inline-block; margin-right: 20px; }
 footer { border-top: 1px solid var(--pa-line); padding: 24px 0 48px; font-size: var(--pa-text); color: var(--pa-ink-2); }
 @media (max-width: 640px) {
-  :root { --page-gutter: 16px; }
+  :root { --page-gutter: 16px; --page-indent: 12px; }
   .top .ds-header { padding-top: 12px; padding-bottom: 10px; gap: 12px; }
   .top .ds-header__title { font-size: 18px; line-height: 26px; }
   .top .ds-header__meta { display: none; }
