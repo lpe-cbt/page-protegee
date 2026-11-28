@@ -57,6 +57,42 @@ body:has(#lang-fr:checked) [data-lang="en"] { display: none; }
 .toc li:first-child a { margin-left: -10px; }
 .toc a:hover { color: var(--pa-ink); background: var(--pa-wash); }
 .toc a:focus-visible { outline-offset: -2px; }
+@supports not (animation-timeline: view()) {
+body:has(#method:target) .toc a[href="#method"],
+body:has(#exercise:target) .toc a[href="#exercise"],
+body:has(#solution:target) .toc a[href="#solution"],
+body:has(#dev:target) .toc a[href="#dev"],
+body:has(#ai:target) .toc a[href="#ai"],
+body:has(#method-fr:target) .toc a[href="#method-fr"],
+body:has(#exercise-fr:target) .toc a[href="#exercise-fr"],
+body:has(#solution-fr:target) .toc a[href="#solution-fr"],
+body:has(#dev-fr:target) .toc a[href="#dev-fr"],
+body:has(#ai-fr:target) .toc a[href="#ai-fr"] { color: var(--pa-ink); background: var(--pa-yellow); }
+}
+@keyframes toc-on { from, to { color: var(--pa-ink); background: var(--pa-yellow); } }
+@supports (animation-timeline: view()) {
+  body { timeline-scope: --t-method, --t-exercise, --t-solution, --t-dev, --t-ai, --t-method-fr, --t-exercise-fr, --t-solution-fr, --t-dev-fr, --t-ai-fr; }
+  #method { view-timeline: --t-method block; view-timeline-inset: 35% 65%; }
+  #exercise { view-timeline: --t-exercise block; view-timeline-inset: 35% 65%; }
+  #solution { view-timeline: --t-solution block; view-timeline-inset: 35% 65%; }
+  #dev { view-timeline: --t-dev block; view-timeline-inset: 35% 65%; }
+  #ai { view-timeline: --t-ai block; view-timeline-inset: 35% 65%; }
+  #method-fr { view-timeline: --t-method-fr block; view-timeline-inset: 35% 65%; }
+  #exercise-fr { view-timeline: --t-exercise-fr block; view-timeline-inset: 35% 65%; }
+  #solution-fr { view-timeline: --t-solution-fr block; view-timeline-inset: 35% 65%; }
+  #dev-fr { view-timeline: --t-dev-fr block; view-timeline-inset: 35% 65%; }
+  #ai-fr { view-timeline: --t-ai-fr block; view-timeline-inset: 35% 65%; }
+  .toc a[href="#method"] { animation: toc-on linear none; animation-timeline: --t-method; }
+  .toc a[href="#exercise"] { animation: toc-on linear none; animation-timeline: --t-exercise; }
+  .toc a[href="#solution"] { animation: toc-on linear none; animation-timeline: --t-solution; }
+  .toc a[href="#dev"] { animation: toc-on linear none; animation-timeline: --t-dev; }
+  .toc a[href="#ai"] { animation: toc-on linear none; animation-timeline: --t-ai; }
+  .toc a[href="#method-fr"] { animation: toc-on linear none; animation-timeline: --t-method-fr; }
+  .toc a[href="#exercise-fr"] { animation: toc-on linear none; animation-timeline: --t-exercise-fr; }
+  .toc a[href="#solution-fr"] { animation: toc-on linear none; animation-timeline: --t-solution-fr; }
+  .toc a[href="#dev-fr"] { animation: toc-on linear none; animation-timeline: --t-dev-fr; }
+  .toc a[href="#ai-fr"] { animation: toc-on linear none; animation-timeline: --t-ai-fr; }
+}
 .wrap { max-width: calc(var(--page-max) + 2 * var(--page-gutter)); margin: 0 auto; padding: 0 var(--page-gutter); }
 .draft { display: flex; align-items: center; gap: 8px; margin: 24px 0 0; font-size: var(--pa-text); color: var(--pa-ink-2); }
 main { padding-bottom: 64px; }
